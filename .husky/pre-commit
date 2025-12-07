@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+
+pnpm lint:es && pnpm lint:style && pnpm spellcheck
+
